@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Ordering System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🍔 Foodie</h2>
+  <input type="text" id="search" placeholder="Search food..." onkeyup="searchFood()">
+  <button onclick="toggleCart()">🛒 Cart</button>
+</header>
+
+<div class="categories">
+  <button onclick="filterCategory('all')">All</button>
+  <button onclick="filterCategory('pizza')">Pizza</button>
+  <button onclick="filterCategory('burger')">Burger</button>
+  <button onclick="filterCategory('drinks')">Drinks</button>
+  <button onclick="filterCategory('snacks')">Snacks</button>
+  <button onclick="filterCategory('dessert')">Dessert</button>
+</div>
+
+<div id="menu"></div>
+
+<!-- Cart Panel -->
+<div id="cartPanel" class="cart-panel">
+
+  <div class="cart-header">
+    <h3>🛒 Your Cart</h3>
+    <button class="close-btn" onclick="toggleCart()">✖</button>
+  </div>
+
+  <div id="cartItems"></div>
+  <h4 id="total">Total: ₹0</h4>
+  <button onclick="placeOrder()">Place Order</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
